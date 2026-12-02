@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+chroma_db/
+credentials.json
+token.json
+token_gmail.json
+token*.json
+*.txt
+Mummy/
